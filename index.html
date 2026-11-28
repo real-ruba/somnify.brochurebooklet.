@@ -1616,10 +1616,10 @@
                 Includes Full Charging Case, Two Separate Somnify Buds, Soft Silicone Ear Tips &amp; Dream-Dashboard Access.
               </p>
 
-              <a id="orderNowCtaBtn" href="https://somn-ify.netlify.app" target="_blank" rel="noopener noreferrer"
-                style="display:inline-block; text-decoration:none; padding:6px 15px; background:#8A968E; color:#FAF4E8; border:1px solid #FAF4E8; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
+              <button id="orderNowCtaBtn" type="button"
+                style="padding:6px 15px; background:#8A968E; color:#FAF4E8; border:1px solid #FAF4E8; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
                 ORDER NOW
-              </a>
+              </button>
               <div id="orderConfirmNote" style="margin-top:5px; font-family:var(--font-mono); font-size:8px; letter-spacing:0.1em; color:#F2CE7E; min-height:11px;"></div>
             </div>
 
@@ -1891,7 +1891,7 @@
         const orderNote = document.getElementById('orderConfirmNote');
         if (orderBtn && orderNote) {
           orderBtn.addEventListener('click', () => {
-            orderNote.textContent = 'OPENING SOMN-IFY.NETLIFY.APP...';
+            orderNote.textContent = 'DEMO RESERVATION ACTIVE — SCAN QR ABOVE TO CONTINUE';
           });
         }
 
