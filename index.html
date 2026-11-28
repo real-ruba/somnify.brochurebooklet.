@@ -56,6 +56,42 @@
       justify-content: space-between;
       padding: 10px 14px 12px 14px;
       gap: 8px;
+      position: relative;
+    }
+
+    /* Top Background Callout Prompt Indicating to Flip Page to See */
+    .top-bg-flip-banner {
+      position: relative;
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: linear-gradient(90deg, rgba(92, 26, 40, 0.92) 0%, rgba(122, 38, 56, 0.92) 55%, rgba(92, 26, 40, 0.92) 100%);
+      border: 1px solid rgba(250, 244, 232, 0.34);
+      box-shadow: 0 6px 16px rgba(42, 22, 27, 0.22);
+      color: #FAF4E8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-avantgarde);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      z-index: 25;
+      pointer-events: none;
+    }
+
+    .top-bg-flip-pulse {
+      display: inline-block;
+      animation: flipArrowBounce 1.4s ease-in-out infinite;
+    }
+
+    @keyframes flipArrowBounce {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(4px); }
     }
 
     /* Top Editorial Masthead Bar */
@@ -172,6 +208,12 @@
       body {
         padding: 6px 8px 8px 8px;
         gap: 6px;
+      }
+
+      .top-bg-flip-banner {
+        padding: 5px 8px;
+        font-size: 8px;
+        letter-spacing: 0.09em;
       }
 
       .desk-header {
@@ -791,6 +833,12 @@
   </style>
 </head>
 <body>
+
+  <!-- Top Background Callout Prompt Indicating to Flip Page to See -->
+  <div class="top-bg-flip-banner" role="status" aria-live="polite">
+    <span>FLIP THE PAGE TO SEE WHAT'S INSIDE</span>
+    <span class="top-bg-flip-pulse" aria-hidden="true">→</span>
+  </div>
 
   <!-- Top Editorial Masthead Bar -->
   <header class="desk-header">
@@ -1556,7 +1604,7 @@
           html: `
             <div class="running-head">
               <span>XIV. ABOUT US</span>
-              <span>TEAM LAXPARION • IEEE VIGYOR</span>
+              <span>TEAM LAXPARION • IEEE VIBGYOR</span>
             </div>
 
             <div>
@@ -1564,27 +1612,27 @@
               <h2 class="article-serif-title">We Are Team Laxparion</h2>
               <div class="brochure-ornament-bar"></div>
               <p class="article-deck">
-                Created by Team Laxparion as a fictional product concept for the Vigyor competition by IEEE.
+                Created by Team Laxparion as a fictional product concept for the VIBGYOR competition by IEEE.
               </p>
               <p class="editorial-body-copy">
-                We are Team Laxparion, and we developed Somnify as a fictional product concept for the Vigyor competition hosted by IEEE. It imagines side-sleeper earbuds that pair gentle overnight lecture playback with restful sleep for this brochure.
+                We are Team Laxparion, and we developed Somnify as a fictional product concept for the VIBGYOR competition hosted by IEEE. It imagines side-sleeper earbuds that pair gentle overnight lecture playback with restful sleep for this brochure.
               </p>
             </div>
 
             <div class="sage-burgundy-plate" style="border-radius:4px; padding:7px 9px; display:flex; align-items:center; justify-content:space-between; gap:8px;">
               <div>
                 <div style="font-family:var(--font-mono); font-size:7.5px; font-weight:800; letter-spacing:0.1em; color:#5C1A28; text-transform:uppercase;">
-                  TEAM LAXPARION • IEEE VIGYOR ENTRY
+                  TEAM LAXPARION • IEEE VIBGYOR ENTRY
                 </div>
                 <div style="font-size:9.5px; color:#2A161B; margin-top:2px;">
-                  Fictional product concept by Team Laxparion for the Vigyor competition by IEEE.
+                  Fictional product concept by Team Laxparion for the VIBGYOR competition by IEEE.
                 </div>
               </div>
               ${budStamp('#8A968E', '#5C1A28', 58, 34)}
             </div>
 
             <div class="folio-footer">
-              <span>TEAM LAXPARION • IEEE VIGYOR</span>
+              <span>TEAM LAXPARION • IEEE VIBGYOR</span>
               <span>FOLIO 15 / 16</span>
             </div>
           `
@@ -1616,10 +1664,10 @@
                 Includes Full Charging Case, Two Separate Somnify Buds, Soft Silicone Ear Tips &amp; Dream-Dashboard Access.
               </p>
 
-              <button id="orderNowCtaBtn" type="button"
-                style="padding:6px 15px; background:#8A968E; color:#FAF4E8; border:1px solid #FAF4E8; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
+              <a id="orderNowCtaBtn" href="https://somn-ify.netlify.app" target="_blank" rel="noopener noreferrer"
+                style="display:inline-block; text-decoration:none; padding:6px 15px; background:#8A968E; color:#FAF4E8; border:1px solid #FAF4E8; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
                 ORDER NOW
-              </button>
+              </a>
               <div id="orderConfirmNote" style="margin-top:5px; font-family:var(--font-mono); font-size:8px; letter-spacing:0.1em; color:#F2CE7E; min-height:11px;"></div>
             </div>
 
@@ -1891,7 +1939,7 @@
         const orderNote = document.getElementById('orderConfirmNote');
         if (orderBtn && orderNote) {
           orderBtn.addEventListener('click', () => {
-            orderNote.textContent = 'DEMO RESERVATION ACTIVE — SCAN QR ABOVE TO CONTINUE';
+            orderNote.textContent = 'OPENING SOMN-IFY.NETLIFY.APP...';
           });
         }
 
