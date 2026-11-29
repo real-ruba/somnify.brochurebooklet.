@@ -213,6 +213,7 @@
 
     @media (max-width: 767px) {
       .studio-stage {
+        perspective: none;
         padding: 2px 0;
         flex: 1 1 auto;
         min-height: 0;
@@ -228,6 +229,7 @@
         min-height: 0;
         padding: 6px 7px 8px 7px;
         transform: none !important;
+        transform-style: flat;
       }
     }
 
@@ -251,6 +253,7 @@
     @media (max-width: 767px) {
       .paper-block {
         grid-template-columns: 1fr;
+        transform-style: flat;
         box-shadow:
           3px 0 0 #E5DDD0,
           6px 0 0 #D8CEBE,
@@ -559,6 +562,47 @@
     @media (max-width: 767px) {
       .turning-leaf-3d {
         width: 100%;
+        transform-style: flat;
+      }
+
+      .turning-leaf-3d.active-next {
+        animation: mobileSlideForward 0.24s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+      }
+
+      .turning-leaf-3d.active-prev {
+        animation: mobileSlideBackward 0.24s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+      }
+
+      .turning-leaf-3d .leaf-face {
+        padding: 9px 11px 7px 11px;
+        box-shadow: -8px 0 20px rgba(0, 0, 0, 0.18);
+        will-change: transform, opacity;
+      }
+
+      .turning-leaf-3d .leaf-face-back {
+        display: none;
+      }
+    }
+
+    @keyframes mobileSlideForward {
+      0% {
+        transform: translate3d(0, 0, 0);
+        opacity: 1;
+      }
+      100% {
+        transform: translate3d(-102%, 0, 0);
+        opacity: 0.92;
+      }
+    }
+
+    @keyframes mobileSlideBackward {
+      0% {
+        transform: translate3d(-102%, 0, 0);
+        opacity: 0.92;
+      }
+      100% {
+        transform: translate3d(0, 0, 0);
+        opacity: 1;
       }
     }
 
@@ -1885,7 +1929,7 @@
             </div>
 
             <div class="folio-footer">
-              <span>SOMNIFY.COM • SCAN DEMO QR</span>
+              <span style="font-size:7.2px; letter-spacing:0.08em;">A DIGITAL BROCHURE BY RUBA FATHIMA</span>
               <span>FOLIO 19 / 20</span>
             </div>
           `
@@ -2201,11 +2245,9 @@
 
         if (mobile) {
           const oldPage = MAGAZINE_PAGES[currentIndex];
-          const nextPage = MAGAZINE_PAGES[currentIndex + 1];
           turningFrontFace.className = `leaf-face leaf-face-front ${oldPage.spreadClass}`;
           turningFrontFace.innerHTML = oldPage.html;
-          turningBackFace.className = `leaf-face leaf-face-back ${nextPage.spreadClass}`;
-          turningBackFace.innerHTML = nextPage.html;
+          turningBackFace.innerHTML = '';
 
           currentIndex += 1;
           renderSpread();
@@ -2230,12 +2272,15 @@
         void turningLeaf3d.offsetWidth;
         turningLeaf3d.classList.add('active-next');
 
+        const animDuration = mobile ? 245 : 680;
         setTimeout(() => {
           turningLeaf3d.classList.remove('active-next');
-          renderSpread();
+          if (!mobile) {
+            renderSpread();
+          }
           isTurning = false;
           syncAtelierStateAfterFlip();
-        }, 680);
+        }, animDuration);
       }
 
       /* Realistic 2-Sided 3D Leaf Turn Backward */
@@ -2249,12 +2294,10 @@
         playPageFlipSound('prev');
 
         if (mobile) {
-          const oldPage = MAGAZINE_PAGES[currentIndex];
           const prevPage = MAGAZINE_PAGES[currentIndex - 1];
-          turningFrontFace.className = `leaf-face leaf-face-front ${oldPage.spreadClass}`;
-          turningFrontFace.innerHTML = oldPage.html;
-          turningBackFace.className = `leaf-face leaf-face-back ${prevPage.spreadClass}`;
-          turningBackFace.innerHTML = prevPage.html;
+          turningFrontFace.className = `leaf-face leaf-face-front ${prevPage.spreadClass}`;
+          turningFrontFace.innerHTML = prevPage.html;
+          turningBackFace.innerHTML = '';
 
           currentIndex -= 1;
           renderSpread();
@@ -2278,13 +2321,18 @@
         void turningLeaf3d.offsetWidth;
         turningLeaf3d.classList.add('active-prev');
 
+        const animDuration = mobile ? 245 : 680;
         setTimeout(() => {
           turningLeaf3d.classList.remove('active-prev');
-          renderSpread();
+          if (!mobile) {
+            renderSpread();
+          }
           isTurning = false;
           syncAtelierStateAfterFlip();
-          setTimeout(syncAtelierStateAfterFlip, 40);
-        }, 680);
+          if (!mobile) {
+            setTimeout(syncAtelierStateAfterFlip, 40);
+          }
+        }, animDuration);
       }
 
       function jumpToFolio(idx) {
