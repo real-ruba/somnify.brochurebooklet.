@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SOMNIFY — 3D Hardcover Editorial Magazine</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,6 +34,9 @@
 
     *, *::before, *::after {
       box-sizing: border-box;
+      -webkit-text-size-adjust: none;
+      -moz-text-size-adjust: none;
+      text-size-adjust: none;
     }
 
     html, body {
@@ -41,6 +44,10 @@
       padding: 0;
       width: 100%;
       min-height: 100vh;
+      min-height: 100dvh;
+      -webkit-text-size-adjust: none;
+      -moz-text-size-adjust: none;
+      text-size-adjust: none;
       font-family: var(--font-helvetica);
       color: var(--ink-espresso);
       background:
@@ -208,6 +215,9 @@
       body {
         padding: 6px 8px 8px 8px;
         gap: 6px;
+        min-height: 100dvh;
+        max-height: 100dvh;
+        overflow: hidden;
       }
 
       .top-bg-flip-banner {
@@ -237,15 +247,20 @@
 
       .studio-stage {
         padding: 2px 0;
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow: hidden;
       }
 
       .hardcover-board {
-        aspect-ratio: 4 / 4.35;
+        aspect-ratio: 1 / 1.08;
+        width: auto;
+        height: 100%;
+        max-width: min(100%, calc(72dvh / 1.08));
+        max-height: 72dvh;
         min-height: 0;
-        height: auto;
-        max-height: 74vh;
-        width: 100%;
         padding: 6px 7px 8px 7px;
+        transform: none !important;
       }
     }
 
@@ -365,26 +380,126 @@
       background: linear-gradient(270deg, #F6F0E4 0%, #FAF6EE 88%, #ECE3D3 100%);
     }
 
+    /* Enlarged text on Page 12 (Charging Methods) & Page 13 (Combined Editions + Pricing) */
+    .charging-method-title {
+      font-family: var(--font-mono);
+      font-size: 9.2px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .charging-method-desc {
+      font-size: 11.4px;
+      line-height: 1.32;
+      color: #2A161B;
+      margin-top: 2px;
+    }
+
+    .combined-intro-lead {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 500;
+      line-height: 1.3;
+      color: #575046;
+    }
+
+    .combined-edition-label {
+      font-family: var(--font-mono);
+      font-size: 7.4px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      margin-top: 2px;
+    }
+
+    .combined-tier-title {
+      font-family: var(--font-mono);
+      font-size: 8.8px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .combined-tier-desc {
+      font-size: 10.2px;
+      line-height: 1.25;
+      margin-top: 1px;
+    }
+
+    .combined-tier-price {
+      font-family: var(--font-eurostyle);
+      font-size: 12.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      margin-left: 6px;
+    }
+
     @media (max-width: 767px) {
       .mag-page {
         border-radius: 4px;
-        padding: 12px 13px 10px 13px;
-        overflow-y: auto;
-        -webkit-overflow-scrolling: touch;
-        gap: 6px;
+        padding: 9px 11px 7px 11px;
+        overflow: hidden;
+        gap: 3px;
       }
       .mag-page.mobile-hidden {
         display: none;
       }
       .cover-masthead-serif {
-        font-size: 1.9rem;
+        font-size: 1.75rem;
       }
       .article-serif-title {
-        font-size: 1.02rem;
+        font-size: 0.88rem;
+        line-height: 1.12;
+        margin: 2px 0 3px 0;
+      }
+      .article-deck {
+        font-size: 9.5px;
+        line-height: 1.24;
+        margin-bottom: 4px;
+        padding-bottom: 4px;
       }
       .editorial-body-copy {
-        font-size: 12px;
-        line-height: 1.38;
+        font-size: 10.4px;
+        line-height: 1.28;
+      }
+      .charging-method-title {
+        font-size: 8px;
+      }
+      .charging-method-desc {
+        font-size: 9.8px;
+        line-height: 1.2;
+      }
+      .combined-intro-lead {
+        font-size: 9.6px;
+      }
+      .combined-edition-label {
+        font-size: 6.4px;
+      }
+      .combined-tier-title {
+        font-size: 7.8px;
+      }
+      .combined-tier-desc {
+        font-size: 9px;
+        line-height: 1.16;
+      }
+      .combined-tier-price {
+        font-size: 10.6px;
+      }
+      .pull-quote-print {
+        margin: 4px 0;
+        padding: 4px 7px;
+        font-size: 9.2px;
+        line-height: 1.24;
+      }
+      .intro-multi-plate {
+        height: 92px !important;
+      }
+      .intro-multi-plate svg {
+        height: 70px !important;
+      }
+      .combined-showcase-pricing-plate {
+        height: auto !important;
+        padding: 4px 5px !important;
+        gap: 3px !important;
       }
       .desk-controls {
         padding: 5px 8px;
@@ -1003,7 +1118,7 @@
       }
 
       /* ======================================================================
-         14 AUTHENTIC EDITORIAL MAGAZINE PAGES
+         EDITORIAL MAGAZINE PAGES (PAGES 13 & 14 COMBINED INTO ONE PAGE)
          ====================================================================== */
       const MAGAZINE_PAGES = [
         /* PAGE 01: FRONT COVER — SOMNIFY PICTURE & MASTHEAD */
@@ -1090,13 +1205,13 @@
                 <tr style="border-bottom:1px solid rgba(92,26,40,0.28);"><td style="color:#5C1A28; padding-left:5px;">The Problem &amp; Problem Solving</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folio 04</td></tr>
                 <tr style="border-bottom:1px solid rgba(92,26,40,0.32); background:rgba(92,26,40,0.06);"><td style="color:#5C1A28; padding-left:5px;">Key Features</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folio 05</td></tr>
                 <tr style="border-bottom:1px solid rgba(92,26,40,0.28);"><td style="color:#5C1A28; padding-left:5px;">Architectural Editions (01–05)</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 06–10</td></tr>
-                <tr style="border-bottom:1px solid rgba(92,26,40,0.32); background:rgba(92,26,40,0.06);"><td style="color:#5C1A28; padding-left:5px;">Charging Methods &amp; Finish Atelier</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 11–12</td></tr>
-                <tr style="border-bottom:2px solid #5C1A28;"><td style="color:#5C1A28; padding-left:5px;">Spotlight, Pricing, About &amp; Order</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 13–16</td></tr>
+                <tr style="border-bottom:1px solid rgba(92,26,40,0.32); background:rgba(92,26,40,0.06);"><td style="color:#5C1A28; padding-left:5px;">Finish Atelier &amp; Charging Methods</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 11–12</td></tr>
+                <tr style="border-bottom:2px solid #5C1A28;"><td style="color:#5C1A28; padding-left:5px;">Showcase, Pricing, About &amp; Order</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 13–15</td></tr>
               </table>
             </div>
 
             <div class="sage-burgundy-plate" style="display:flex; align-items:center; justify-content:space-between; padding:6px 10px; border-radius:4px;">
-              <span style="font-family:var(--font-mono); font-size:8px; font-weight:700; color:#5C1A28;">COMPLETE 16-FOLIO OVERVIEW</span>
+              <span style="font-family:var(--font-mono); font-size:8px; font-weight:700; color:#5C1A28;">COMPLETE BROCHURE OVERVIEW</span>
               ${budStamp('#8A968E', '#5C1A28', 64, 38)}
             </div>
 
@@ -1129,7 +1244,7 @@
               </p>
             </div>
 
-            <div class="sage-burgundy-plate" style="width:100%; height:136px; display:flex; flex-direction:column; align-items:center; justify-content:center; border-radius:4px; padding:4px 8px;">
+            <div class="sage-burgundy-plate intro-multi-plate" style="width:100%; height:136px; display:flex; flex-direction:column; align-items:center; justify-content:center; border-radius:4px; padding:4px 8px;">
               <svg viewBox="0 0 360 130" style="width:100%; max-width:320px; height:106px; overflow:visible;" aria-label="Somnify hardware viewed from multiple angles">
                 <ellipse cx="180" cy="116" rx="134" ry="8" fill="rgba(92, 26, 40, 0.16)"/>
 
@@ -1206,7 +1321,7 @@
           `
         },
 
-        /* PAGE 05 (PAGE 4): FEATURES */
+        /* PAGE 05: FEATURES */
         {
           folio: '05',
           spreadClass: '',
@@ -1237,6 +1352,28 @@
             <div class="folio-footer">
               <span>FIVE CORE PILLARS</span>
               <span>FOLIO 05 / 16</span>
+            </div>
+          `
+        },
+
+        /* UNNUMBERED / UNOUTLINED INTRO PAGE BEFORE BURGUNDY SAGE EDITION */
+        {
+          folio: '',
+          spreadClass: '',
+          html: `
+            <div style="margin:auto 0; text-align:center; padding:12px 10px; z-index:5;">
+              <div class="article-rubric" style="letter-spacing:0.22em;">OUR SIGNATURE EDITIONS</div>
+              <h2 class="article-serif-title" style="font-size:1.32rem; margin:8px 0;">Five Distinct Finishes for Every Night</h2>
+              <div class="brochure-ornament-bar" style="max-width:190px; margin:8px auto 12px auto;"></div>
+              <p class="editorial-body-copy" style="max-width:270px; margin:0 auto 10px auto;">
+                Every Somnify edition is sculpted to complement the mood of your room—from quiet twilight study to calm, restorative rest.
+              </p>
+              <blockquote class="pull-quote-print" style="border-left:none; border-top:1px solid rgba(92,26,40,0.22); border-bottom:1px solid rgba(92,26,40,0.22); background:transparent; max-width:260px; margin:10px auto;">
+                “Choose the finish that feels most like home before you close your eyes.”
+              </blockquote>
+              <div style="margin-top:10px;">
+                ${budStamp('#8A968E', '#5C1A28', 68, 40)}
+              </div>
             </div>
           `
         },
@@ -1381,54 +1518,9 @@
           `
         },
 
-        /* PAGE 11 (CURATED): NOCTURNAL CHARGING METHODS */
+        /* PAGE 11 (CURATED): INTERACTIVE MATERIAL & FINISH ATELIER */
         {
           folio: '11',
-          spreadClass: '',
-          html: `
-            <div class="running-head">
-              <span>X. CHARGING ARCHITECTURE</span>
-              <span>POWER &amp; DOCKING</span>
-            </div>
-
-            <div>
-              <div class="article-rubric">EFFORTLESS OVERNIGHT POWER</div>
-              <h2 class="article-serif-title">Charging Methods for Every Night</h2>
-              <div class="brochure-ornament-bar"></div>
-              <p class="editorial-body-copy">
-                Keep both earbuds and the full case ready without cables or study-desk clutter.
-              </p>
-            </div>
-
-            <div class="sage-burgundy-plate" style="display:grid; grid-template-columns:1fr 1fr; gap:6px; border-radius:4px; padding:7px 8px;">
-              <div style="background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-left:3px solid #5C1A28; border-radius:3px; padding:5px 7px;">
-                <div style="font-family:var(--font-mono); font-size:7.5px; font-weight:800; color:#5C1A28;">01 • MAGNETIC CASE DOCK</div>
-                <div style="font-size:9.5px; line-height:1.25; color:#2A161B; margin-top:2px;">Snap buds in to recharge on contact.</div>
-              </div>
-              <div style="background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-left:3px solid #8A968E; border-radius:3px; padding:5px 7px;">
-                <div style="font-family:var(--font-mono); font-size:7.5px; font-weight:800; color:#5E6861;">02 • Qi WIRELESS PAD</div>
-                <div style="font-size:9.5px; line-height:1.25; color:#2A161B; margin-top:2px;">Set case face-down on any nightstand mat.</div>
-              </div>
-              <div style="background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-left:3px solid #8A968E; border-radius:3px; padding:5px 7px;">
-                <div style="font-family:var(--font-mono); font-size:7.5px; font-weight:800; color:#5E6861;">03 • USB-C FAST CHARGE</div>
-                <div style="font-size:9.5px; line-height:1.25; color:#2A161B; margin-top:2px;">15 minutes tops up for a full lecture night.</div>
-              </div>
-              <div style="background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-left:3px solid #5C1A28; border-radius:3px; padding:5px 7px;">
-                <div style="font-family:var(--font-mono); font-size:7.5px; font-weight:800; color:#5C1A28;">04 • REVERSE PHONE SHARE</div>
-                <div style="font-size:9.5px; line-height:1.25; color:#2A161B; margin-top:2px;">Top up on the go from your phone's coil.</div>
-              </div>
-            </div>
-
-            <div class="folio-footer">
-              <span>${budStamp('#8A968E', '#5C1A28', 44, 26)} MULTI-MODE POWER</span>
-              <span>FOLIO 11 / 16</span>
-            </div>
-          `
-        },
-
-        /* PAGE 12 (CURATED): INTERACTIVE MATERIAL & FINISH ATELIER */
-        {
-          folio: '12',
           spreadClass: '',
           html: `
             <div class="running-head">
@@ -1485,114 +1577,127 @@
 
             <div class="folio-footer">
               <span>${budStamp('#8A968E', '#5C1A28', 44, 26)} FULL CASE &amp; DUAL BUDS</span>
+              <span>FOLIO 11 / 16</span>
+            </div>
+          `
+        },
+
+        /* PAGE 12 (CURATED): NOCTURNAL CHARGING METHODS */
+        {
+          folio: '12',
+          spreadClass: '',
+          html: `
+            <div class="running-head">
+              <span>X. CHARGING ARCHITECTURE</span>
+              <span>POWER &amp; DOCKING</span>
+            </div>
+
+            <div>
+              <div class="article-rubric">EFFORTLESS OVERNIGHT POWER</div>
+              <h2 class="article-serif-title">Charging Methods for Every Night</h2>
+              <div class="brochure-ornament-bar"></div>
+              <p class="editorial-body-copy">
+                Keep both earbuds and the full case ready without cables or study-desk clutter.
+              </p>
+            </div>
+
+            <div class="sage-burgundy-plate" style="display:grid; grid-template-columns:1fr 1fr; gap:6px; border-radius:4px; padding:7px 8px;">
+              <div style="background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-left:3px solid #5C1A28; border-radius:3px; padding:6px 8px;">
+                <div class="charging-method-title" style="color:#5C1A28;">01 • MAGNETIC CASE DOCK</div>
+                <div class="charging-method-desc">Snap buds in to recharge on contact.</div>
+              </div>
+              <div style="background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-left:3px solid #8A968E; border-radius:3px; padding:6px 8px;">
+                <div class="charging-method-title" style="color:#5E6861;">02 • Qi WIRELESS PAD</div>
+                <div class="charging-method-desc">Set case face-down on any nightstand mat.</div>
+              </div>
+              <div style="background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-left:3px solid #8A968E; border-radius:3px; padding:6px 8px;">
+                <div class="charging-method-title" style="color:#5E6861;">03 • USB-C FAST CHARGE</div>
+                <div class="charging-method-desc">15 minutes tops up for a full lecture night.</div>
+              </div>
+              <div style="background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-left:3px solid #5C1A28; border-radius:3px; padding:6px 8px;">
+                <div class="charging-method-title" style="color:#5C1A28;">04 • REVERSE PHONE SHARE</div>
+                <div class="charging-method-desc">Top up on the go from your phone's coil.</div>
+              </div>
+            </div>
+
+            <div class="folio-footer">
+              <span>${budStamp('#8A968E', '#5C1A28', 44, 26)} MULTI-MODE POWER</span>
               <span>FOLIO 12 / 16</span>
             </div>
           `
         },
 
-        /* PAGE 13: ALL FIVE EDITIONS SHOWCASE */
+        /* COMBINED PAGE 13 & 14: ALL FIVE EDITIONS SHOWCASE + PRICING ON ONE PAGE */
         {
-          folio: '13',
+          folio: '13–14',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>XII. NIGHT EDITION SPOTLIGHT</span>
-              <span>OBSIDIAN COBALT • AD</span>
+              <span>XII–XIII. EDITIONS &amp; PRICING</span>
+              <span>SLEEP DEEP • WAKE READY</span>
             </div>
 
             <div style="text-align:center;">
-              <div class="article-rubric">OBSIDIAN COBALT EDITION</div>
-              <h2 class="article-serif-title" style="margin-bottom:3px;">Sleep Deep. Absorb More. Wake Ready.</h2>
-              <p style="margin:0; font-family:var(--font-sans); font-size:10.5px; font-weight:500; color:#575046;">
-                Every lecture played softly through the night—zero all-nighters, zero burnout.
+              <h2 class="article-serif-title" style="margin-bottom:2px; font-size:1.12rem;">Sleep Deep. Absorb More. Wake Ready.</h2>
+              <p class="combined-intro-lead">
+                Every lecture played softly through the night—select your edition tier below.
               </p>
             </div>
 
-            <div class="sage-burgundy-plate" style="width:100%; height:194px; display:flex; flex-direction:column; justify-content:space-between; border-radius:4px; padding:8px;">
-              <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:6px; align-items:center;">
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:4px 2px;">
-                  ${budStamp('#8A968E', '#5C1A28', 62, 38)}
-                  <span style="font-family:var(--font-mono); font-size:6.5px; font-weight:800; letter-spacing:0.06em; color:#5C1A28; margin-top:2px;">BURGUNDY SAGE</span>
+            <div class="sage-burgundy-plate combined-showcase-pricing-plate" style="width:100%; display:flex; flex-direction:column; justify-content:space-between; border-radius:4px; padding:6px 7px; gap:5px;">
+              <div style="display:grid; grid-template-columns:repeat(5, 1fr); gap:4px; align-items:center;">
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
+                  ${budStamp('#8A968E', '#5C1A28', 42, 25)}
+                  <span class="combined-edition-label" style="color:#5C1A28;">BURGUNDY</span>
                 </div>
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:4px 2px;">
-                  ${budStamp('#27A8FF', '#181D26', 62, 38)}
-                  <span style="font-family:var(--font-mono); font-size:6.5px; font-weight:800; letter-spacing:0.06em; color:#2A161B; margin-top:2px;">OBSIDIAN COBALT</span>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
+                  ${budStamp('#27A8FF', '#181D26', 42, 25)}
+                  <span class="combined-edition-label" style="color:#2A161B;">COBALT</span>
                 </div>
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:4px 2px;">
-                  ${budStamp('#E5B96B', '#59544E', 62, 38)}
-                  <span style="font-family:var(--font-mono); font-size:6.5px; font-weight:800; letter-spacing:0.06em; color:#2A161B; margin-top:2px;">WARM TITANIUM</span>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
+                  ${budStamp('#E5B96B', '#59544E', 42, 25)}
+                  <span class="combined-edition-label" style="color:#2A161B;">TITANIUM</span>
                 </div>
-              </div>
-              <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:6px; width:74%; margin:0 auto; align-items:center;">
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:4px 2px;">
-                  ${budStamp('#D97B93', '#45363B', 62, 38)}
-                  <span style="font-family:var(--font-mono); font-size:6.5px; font-weight:800; letter-spacing:0.06em; color:#2A161B; margin-top:2px;">DUSK TERRACOTTA</span>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
+                  ${budStamp('#D97B93', '#45363B', 42, 25)}
+                  <span class="combined-edition-label" style="color:#2A161B;">DUSK</span>
                 </div>
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:4px 2px;">
-                  ${budStamp('#5CE1E6', '#1D2A33', 62, 38)}
-                  <span style="font-family:var(--font-mono); font-size:6.5px; font-weight:800; letter-spacing:0.06em; color:#2A161B; margin-top:2px;">FROST CYAN</span>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
+                  ${budStamp('#5CE1E6', '#1D2A33', 42, 25)}
+                  <span class="combined-edition-label" style="color:#2A161B;">FROST</span>
                 </div>
               </div>
-              <div style="text-align:center; font-family:var(--font-mono); font-size:7.5px; font-weight:700; letter-spacing:0.12em; color:#5C1A28; text-transform:uppercase;">
-                ALL FIVE EDITIONS • FULL CASE &amp; DUAL BUDS
+
+              <div style="display:flex; flex-direction:column; gap:4px;">
+                <div style="display:flex; justify-content:space-between; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.25); border-left:3px solid #8A968E; border-radius:3px; padding:5px 8px;">
+                  <div>
+                    <div class="combined-tier-title" style="color:#5E6861;">CORE EDITION • CASE + DUAL BUDS</div>
+                    <div class="combined-tier-desc" style="color:#2A161B;">Silicone tips, USB-C cable &amp; standard sleep pacing</div>
+                  </div>
+                  <div class="combined-tier-price" style="color:#5C1A28;">$179</div>
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; background:#5C1A28; color:#FAF4E8; border:1px solid #5C1A28; border-radius:3px; padding:5px 8px;">
+                  <div>
+                    <div class="combined-tier-title" style="color:#C9B99A;">SCHOLAR BUNDLE • ALL 5 FINISHES + RECAP+</div>
+                    <div class="combined-tier-desc" style="color:rgba(250,244,232,0.92);">Full case, dual buds, wireless pad &amp; Dream-Dashboard</div>
+                  </div>
+                  <div class="combined-tier-price" style="color:#FAF4E8;">$229</div>
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.25); border-left:3px solid #5C1A28; border-radius:3px; padding:5px 8px;">
+                  <div>
+                    <div class="combined-tier-title" style="color:#5C1A28;">DREAM-DASHBOARD ANNUAL PASS</div>
+                    <div class="combined-tier-desc" style="color:#2A161B;">Unlimited lecture recap notes &amp; cycle analytics</div>
+                  </div>
+                  <div class="combined-tier-price" style="color:#5C1A28;">$49/YR</div>
+                </div>
               </div>
             </div>
 
             <div class="folio-footer">
-              <span>NOCTURNAL ACOUSTICS</span>
-              <span>FOLIO 13 / 16</span>
-            </div>
-          `
-        },
-
-        /* PAGE 14: PRICING CONTENT PAGE */
-        {
-          folio: '14',
-          spreadClass: '',
-          html: `
-            <div class="running-head">
-              <span>XIII. PRICING &amp; PACKAGES</span>
-              <span>EDITION TIERS</span>
-            </div>
-
-            <div>
-              <div class="article-rubric">TRANSPARENT BROCHURE PRICING</div>
-              <h2 class="article-serif-title">Somnify Editions &amp; Care Plans</h2>
-              <div class="brochure-ornament-bar"></div>
-              <p class="article-deck">
-                Select the hardware finish and study companion tier tailored to your overnight learning routine.
-              </p>
-            </div>
-
-            <div class="sage-burgundy-plate" style="border-radius:4px; padding:8px; display:flex; flex-direction:column; gap:6px;">
-              <div style="display:flex; justify-content:space-between; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.25); border-left:4px solid #8A968E; border-radius:3px; padding:6px 8px;">
-                <div>
-                  <div style="font-family:var(--font-mono); font-size:8px; font-weight:800; color:#5E6861;">CORE EDITION • CASE + DUAL BUDS</div>
-                  <div style="font-size:9.5px; color:#2A161B;">Silicone tips, USB-C cable &amp; standard sleep pacing</div>
-                </div>
-                <div style="font-family:var(--font-eurostyle); font-size:12px; font-weight:800; color:#5C1A28;">$179</div>
-              </div>
-
-              <div style="display:flex; justify-content:space-between; align-items:center; background:#5C1A28; color:#FAF4E8; border:1px solid #5C1A28; border-radius:3px; padding:6px 8px;">
-                <div>
-                  <div style="font-family:var(--font-mono); font-size:8px; font-weight:800; color:#C9B99A;">SCHOLAR BUNDLE • ALL 5 FINISHES + RECAP+</div>
-                  <div style="font-size:9.5px; color:rgba(250,244,232,0.9);">Full case, dual buds, wireless pad &amp; Dream-Dashboard</div>
-                </div>
-                <div style="font-family:var(--font-eurostyle); font-size:12px; font-weight:800; color:#FAF4E8;">$229</div>
-              </div>
-
-              <div style="display:flex; justify-content:space-between; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.25); border-left:4px solid #5C1A28; border-radius:3px; padding:6px 8px;">
-                <div>
-                  <div style="font-family:var(--font-mono); font-size:8px; font-weight:800; color:#5C1A28;">DREAM-DASHBOARD ANNUAL PASS</div>
-                  <div style="font-size:9.5px; color:#2A161B;">Unlimited lecture recap notes &amp; cycle analytics</div>
-                </div>
-                <div style="font-family:var(--font-eurostyle); font-size:12px; font-weight:800; color:#5C1A28;">$49/YR</div>
-              </div>
-            </div>
-
-            <div class="folio-footer">
-              <span>${budStamp('#8A968E', '#5C1A28', 44, 26)} 30-NIGHT SLEEP TRIAL</span>
-              <span>FOLIO 14 / 16</span>
+              <span>ALL 5 EDITIONS &amp; PRICING</span>
+              <span>FOLIO 13–14 / 16</span>
             </div>
           `
         },
@@ -1778,6 +1883,10 @@
         return window.innerWidth < 768;
       }
 
+      function formatFolioLabel(folio) {
+        return folio ? `FOLIO ${folio} / 16` : 'EDITIONS INTRO';
+      }
+
       function applyAtelierEditionByIndex(idx) {
         const parsedIdx = Number.isInteger(idx) ? idx : parseInt(idx, 10);
         const safeIdx = Number.isNaN(parsedIdx)
@@ -1914,7 +2023,7 @@
           rightPage.className = 'mag-page mag-page-right mobile-hidden';
           rightPage.innerHTML = '';
 
-          folioStatus.textContent = `FOLIO ${p.folio} / ${MAGAZINE_PAGES.length}`;
+          folioStatus.textContent = formatFolioLabel(p.folio);
         } else {
           const leftIdx = currentIndex % 2 === 0 ? currentIndex : currentIndex - 1;
           const rightIdx = Math.min(leftIdx + 1, MAGAZINE_PAGES.length - 1);
@@ -1927,7 +2036,9 @@
           rightPage.className = `mag-page mag-page-right ${pR.spreadClass}`;
           rightPage.innerHTML = pR.html + (rightIdx < MAGAZINE_PAGES.length - 1 ? '<div class="page-curl-hotspot" title="Turn Page"></div>' : '');
 
-          folioStatus.textContent = `FOLIOS ${pL.folio}–${pR.folio} / ${MAGAZINE_PAGES.length}`;
+          const leftLabel = pL.folio ? `FOLIO ${pL.folio}` : 'INTRO';
+          const rightLabel = pR.folio ? `${pR.folio} / 16` : 'INTRO / 16';
+          folioStatus.textContent = `${leftLabel}–${rightLabel}`;
         }
 
         document.querySelectorAll('.page-curl-hotspot').forEach((curl) => {
@@ -2079,7 +2190,7 @@
           const dot = document.createElement('button');
           dot.type = 'button';
           dot.className = 'f-dot';
-          dot.setAttribute('aria-label', `Folio ${p.folio}`);
+          dot.setAttribute('aria-label', p.folio ? `Folio ${p.folio}` : 'Editions Intro');
           dot.addEventListener('click', () => jumpToFolio(idx));
           folioDots.appendChild(dot);
         });
