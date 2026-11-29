@@ -428,6 +428,11 @@
         font-size: 10.4px;
         line-height: 1.28;
       }
+      .who-we-are-large {
+        font-size: 1.12rem !important;
+        line-height: 1.15 !important;
+        white-space: nowrap !important;
+      }
       .charging-method-title {
         font-size: 8px;
       }
@@ -714,6 +719,18 @@
       color: var(--ink-espresso);
       margin: 4px 0 6px 0;
       text-transform: uppercase;
+    }
+
+    .who-we-are-large {
+      font-family: var(--font-eurostyle);
+      font-size: 1.52rem;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--ink-espresso);
+      white-space: nowrap;
+      margin: 0;
     }
 
     .article-deck {
@@ -1095,7 +1112,7 @@
           html: `
             <div class="running-head">
               <span>PRODUCT BROCHURE • VOL. I</span>
-              <span>ISSUE N° 01 • 16 FOLIOS</span>
+              <span>ISSUE N° 01 • 20 FOLIOS</span>
             </div>
 
             <div style="text-align:center; z-index:5;">
@@ -1145,7 +1162,7 @@
 
             <div class="folio-footer">
               <span>${budStamp('#8A968E', '#5C1A28', 44, 26)} TURN PAGE TO BEGIN</span>
-              <span>FOLIO 01 / 16</span>
+              <span>FOLIO 01 / 20</span>
             </div>
           `
         },
@@ -1171,9 +1188,9 @@
                 <tr style="border-bottom:1px solid rgba(92,26,40,0.32); background:rgba(92,26,40,0.06);"><td style="color:#5C1A28; padding-left:5px;">Introduction: Meet Somnify</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folio 03</td></tr>
                 <tr style="border-bottom:1px solid rgba(92,26,40,0.28);"><td style="color:#5C1A28; padding-left:5px;">The Problem &amp; Problem Solving</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folio 04</td></tr>
                 <tr style="border-bottom:1px solid rgba(92,26,40,0.32); background:rgba(92,26,40,0.06);"><td style="color:#5C1A28; padding-left:5px;">Key Features</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folio 05</td></tr>
-                <tr style="border-bottom:1px solid rgba(92,26,40,0.28);"><td style="color:#5C1A28; padding-left:5px;">Architectural Editions (01–05)</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 06–10</td></tr>
-                <tr style="border-bottom:1px solid rgba(92,26,40,0.32); background:rgba(92,26,40,0.06);"><td style="color:#5C1A28; padding-left:5px;">Finish Atelier &amp; Charging Methods</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 11–12</td></tr>
-                <tr style="border-bottom:2px solid #5C1A28;"><td style="color:#5C1A28; padding-left:5px;">Showcase, Pricing, About &amp; Order</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 13–15</td></tr>
+                <tr style="border-bottom:1px solid rgba(92,26,40,0.28);"><td style="color:#5C1A28; padding-left:5px;">Architectural Editions (01–08)</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 06–13</td></tr>
+                <tr style="border-bottom:1px solid rgba(92,26,40,0.32); background:rgba(92,26,40,0.06);"><td style="color:#5C1A28; padding-left:5px;">Finish Atelier &amp; Charging Methods</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 14–15</td></tr>
+                <tr style="border-bottom:2px solid #5C1A28;"><td style="color:#5C1A28; padding-left:5px;">Showcase, Pricing, Who We Are &amp; About</td><td style="color:#5C1A28; font-weight:800; padding-right:5px;">Folios 16–19</td></tr>
               </table>
             </div>
 
@@ -1184,7 +1201,7 @@
 
             <div class="folio-footer">
               <span>BROCHURE INDEX</span>
-              <span>FOLIO 02 / 16</span>
+              <span>FOLIO 02 / 20</span>
             </div>
           `
         },
@@ -1246,7 +1263,7 @@
 
             <div class="folio-footer">
               <span>ZERO-EFFORT • ZERO-SCREEN</span>
-              <span>FOLIO 03 / 16</span>
+              <span>FOLIO 03 / 20</span>
             </div>
           `
         },
@@ -1283,7 +1300,7 @@
 
             <div class="folio-footer">
               <span>${budStamp('#8A968E', '#5C1A28', 44, 26)} BURNOUT IS NOT A BADGE</span>
-              <span>FOLIO 04 / 16</span>
+              <span>FOLIO 04 / 20</span>
             </div>
           `
         },
@@ -1318,7 +1335,7 @@
 
             <div class="folio-footer">
               <span>FIVE CORE PILLARS</span>
-              <span>FOLIO 05 / 16</span>
+              <span>FOLIO 05 / 20</span>
             </div>
           `
         },
@@ -1330,7 +1347,7 @@
           html: `
             <div style="margin:auto 0; text-align:center; padding:12px 10px; z-index:5;">
               <div class="article-rubric" style="letter-spacing:0.22em;">OUR SIGNATURE EDITIONS</div>
-              <h2 class="article-serif-title" style="font-size:1.32rem; margin:8px 0;">Five Distinct Finishes for Every Night</h2>
+              <h2 class="article-serif-title" style="font-size:1.32rem; margin:8px 0;">Eight Distinct Finishes for Every Night</h2>
               <div class="brochure-ornament-bar" style="max-width:190px; margin:8px auto 12px auto;"></div>
               <p class="editorial-body-copy" style="max-width:270px; margin:0 auto 10px auto;">
                 Every Somnify edition is sculpted to complement the mood of your room—from quiet twilight study to calm, restorative rest.
@@ -1345,13 +1362,13 @@
           `
         },
 
-        /* PAGE 06 (EDITION 1 OF 5): BURGUNDY SAGE EDITION */
+        /* PAGE 06 (EDITION 1 OF 8): BURGUNDY SAGE EDITION */
         {
           folio: '06',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>V. ARCHITECTURAL EDITION 01 / 05</span>
+              <span>V. ARCHITECTURAL EDITION 01 / 08</span>
               <span>BURGUNDY SAGE</span>
             </div>
 
@@ -1367,19 +1384,19 @@
             ${largeEditionPlate('BURGUNDY SAGE', '#5C1A28', '#8A968E', '#FAF4E8')}
 
             <div class="folio-footer">
-              <span>EDITION 01 OF 05</span>
-              <span>FOLIO 06 / 16</span>
+              <span>EDITION 01 OF 08</span>
+              <span>FOLIO 06 / 20</span>
             </div>
           `
         },
 
-        /* PAGE 07 (EDITION 2 OF 5): OBSIDIAN COBALT EDITION */
+        /* PAGE 07 (EDITION 2 OF 8): OBSIDIAN COBALT EDITION */
         {
           folio: '07',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>VI. ARCHITECTURAL EDITION 02 / 05</span>
+              <span>VI. ARCHITECTURAL EDITION 02 / 08</span>
               <span>OBSIDIAN COBALT</span>
             </div>
 
@@ -1395,117 +1412,201 @@
             ${largeEditionPlate('OBSIDIAN COBALT', '#181D26', '#27A8FF', '#BAE6FD')}
 
             <div class="folio-footer">
-              <span>EDITION 02 OF 05</span>
-              <span>FOLIO 07 / 16</span>
+              <span>EDITION 02 OF 08</span>
+              <span>FOLIO 07 / 20</span>
             </div>
           `
         },
 
-        /* PAGE 08 (EDITION 3 OF 5): WARM TITANIUM EDITION */
+        /* PAGE 08 (EDITION 3 OF 8): TITANIUM SILVER EDITION */
         {
           folio: '08',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>VII. ARCHITECTURAL EDITION 03 / 05</span>
-              <span>WARM TITANIUM</span>
+              <span>VII. ARCHITECTURAL EDITION 03 / 08</span>
+              <span>TITANIUM SILVER</span>
             </div>
 
             <div>
-              <div class="article-rubric">EDITION III • ARCHITECTURAL STONE</div>
-              <h2 class="article-serif-title">Warm Titanium Edition</h2>
+              <div class="article-rubric">EDITION III • PRECISION ALLOY</div>
+              <h2 class="article-serif-title">Titanium Silver Edition</h2>
               <div class="brochure-ornament-bar"></div>
               <p class="editorial-body-copy">
-                Soft sand-titanium tones balanced by a champagne-gold trim, designed to blend effortlessly into warm architectural interiors.
+                Brushed titanium-silver shell balanced by a crisp silver-champagne trim, engineered for understated modern study spaces.
               </p>
             </div>
 
-            ${largeEditionPlate('WARM TITANIUM', '#59544E', '#E5B96B', '#FEF3C7')}
+            ${largeEditionPlate('TITANIUM SILVER', '#6E7378', '#CBD2D9', '#F8FAFC')}
 
             <div class="folio-footer">
-              <span>EDITION 03 OF 05</span>
-              <span>FOLIO 08 / 16</span>
+              <span>EDITION 03 OF 08</span>
+              <span>FOLIO 08 / 20</span>
             </div>
           `
         },
 
-        /* PAGE 09 (EDITION 4 OF 5): DUSK TERRACOTTA EDITION */
+        /* PAGE 09 (EDITION 4 OF 8): BRUSHED BRONZE EDITION */
         {
           folio: '09',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>VIII. ARCHITECTURAL EDITION 04 / 05</span>
-              <span>DUSK TERRACOTTA</span>
+              <span>VIII. ARCHITECTURAL EDITION 04 / 08</span>
+              <span>BRUSHED BRONZE</span>
             </div>
 
             <div>
-              <div class="article-rubric">EDITION IV • TWILIGHT CLAY</div>
-              <h2 class="article-serif-title">Dusk Terracotta Edition</h2>
+              <div class="article-rubric">EDITION IV • WARM METALLIC</div>
+              <h2 class="article-serif-title">Brushed Bronze Edition</h2>
               <div class="brochure-ornament-bar"></div>
               <p class="editorial-body-copy">
-                Rich dusk-plum and terracotta undertones with a rose-brass accent line inspired by warm sunset horizons before sleep.
+                Rich bronze-toned housing finished with a warm burnished-bronze accent ring for a grounded, tactile evening feel.
               </p>
             </div>
 
-            ${largeEditionPlate('DUSK TERRACOTTA', '#45363B', '#D97B93', '#FCE7F3')}
+            ${largeEditionPlate('BRUSHED BRONZE', '#5A3E2B', '#C68B49', '#FDE68A')}
 
             <div class="folio-footer">
-              <span>EDITION 04 OF 05</span>
-              <span>FOLIO 09 / 16</span>
+              <span>EDITION 04 OF 08</span>
+              <span>FOLIO 09 / 20</span>
             </div>
           `
         },
 
-        /* PAGE 10 (EDITION 5 OF 5): FROST CYAN EDITION */
+        /* PAGE 10 (EDITION 5 OF 8): CREAM IVORY EDITION */
         {
           folio: '10',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>IX. ARCHITECTURAL EDITION 05 / 05</span>
-              <span>FROST CYAN</span>
+              <span>IX. ARCHITECTURAL EDITION 05 / 08</span>
+              <span>CREAM IVORY</span>
             </div>
 
             <div>
-              <div class="article-rubric">EDITION V • ARCTIC GLOW</div>
-              <h2 class="article-serif-title">Frost Cyan Edition</h2>
+              <div class="article-rubric">EDITION V • SOFT COTTON IVORY</div>
+              <h2 class="article-serif-title">Cream Ivory Edition</h2>
               <div class="brochure-ornament-bar"></div>
               <p class="editorial-body-copy">
-                Crisp ice-slate housing paired with a luminous frost-cyan accent rim—designed for calm focus and cool nocturnal clarity.
+                Warm cream-ivory housing paired with a soft gold-linen accent seam—designed for serene bedtime routines and quiet focus.
               </p>
             </div>
 
-            ${largeEditionPlate('FROST CYAN', '#1D2A33', '#5CE1E6', '#CFFAFE')}
+            ${largeEditionPlate('CREAM IVORY', '#EFE5D1', '#B89F72', '#FFFBEB')}
 
             <div class="folio-footer">
-              <span>EDITION 05 OF 05</span>
-              <span>FOLIO 10 / 16</span>
+              <span>EDITION 05 OF 08</span>
+              <span>FOLIO 10 / 20</span>
             </div>
           `
         },
 
-        /* PAGE 11 (CURATED): INTERACTIVE MATERIAL & FINISH ATELIER */
+        /* PAGE 11 (EDITION 6 OF 8): TERRACOTTA COPPER EDITION */
         {
           folio: '11',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>XI. MATERIAL ATELIER</span>
+              <span>X. ARCHITECTURAL EDITION 06 / 08</span>
+              <span>TERRACOTTA COPPER</span>
+            </div>
+
+            <div>
+              <div class="article-rubric">EDITION VI • KILN &amp; COPPER</div>
+              <h2 class="article-serif-title">Terracotta Copper Edition</h2>
+              <div class="brochure-ornament-bar"></div>
+              <p class="editorial-body-copy">
+                Warm terracotta clay finish accented with a glowing copper-bronze seam for rich tonal contrast at dusk.
+              </p>
+            </div>
+
+            ${largeEditionPlate('TERRACOTTA COPPER', '#7E3B2B', '#D97742', '#FFEDD5')}
+
+            <div class="folio-footer">
+              <span>EDITION 06 OF 08</span>
+              <span>FOLIO 11 / 20</span>
+            </div>
+          `
+        },
+
+        /* PAGE 12 (EDITION 7 OF 8): FOREST EMERALD EDITION */
+        {
+          folio: '12',
+          spreadClass: '',
+          html: `
+            <div class="running-head">
+              <span>XI. ARCHITECTURAL EDITION 07 / 08</span>
+              <span>FOREST EMERALD</span>
+            </div>
+
+            <div>
+              <div class="article-rubric">EDITION VII • DEEP CANOPY</div>
+              <h2 class="article-serif-title">Forest Emerald Edition</h2>
+              <div class="brochure-ornament-bar"></div>
+              <p class="editorial-body-copy">
+                Deep forest-emerald matte body framed by a subtle sage-gold rim to bring calm botanical depth to late-night listening.
+              </p>
+            </div>
+
+            ${largeEditionPlate('FOREST EMERALD', '#183C31', '#6BA38B', '#D1FAE5')}
+
+            <div class="folio-footer">
+              <span>EDITION 07 OF 08</span>
+              <span>FOLIO 12 / 20</span>
+            </div>
+          `
+        },
+
+        /* PAGE 13 (EDITION 8 OF 8): OLIVE MOSS EDITION */
+        {
+          folio: '13',
+          spreadClass: '',
+          html: `
+            <div class="running-head">
+              <span>XII. ARCHITECTURAL EDITION 08 / 08</span>
+              <span>OLIVE MOSS</span>
+            </div>
+
+            <div>
+              <div class="article-rubric">EDITION VIII • BOTANICAL STILLNESS</div>
+              <h2 class="article-serif-title">Olive Moss Edition</h2>
+              <div class="brochure-ornament-bar"></div>
+              <p class="editorial-body-copy">
+                Muted olive-moss polymer paired with a soft lichen-sage accent line for unhurried rest and steady recall.
+              </p>
+            </div>
+
+            ${largeEditionPlate('OLIVE MOSS', '#4A5236', '#98A476', '#ECFCCB')}
+
+            <div class="folio-footer">
+              <span>EDITION 08 OF 08</span>
+              <span>FOLIO 13 / 20</span>
+            </div>
+          `
+        },
+
+        /* PAGE 14 (CURATED): INTERACTIVE MATERIAL & FINISH ATELIER */
+        {
+          folio: '14',
+          spreadClass: '',
+          html: `
+            <div class="running-head">
+              <span>XIII. MATERIAL ATELIER</span>
               <span>FINISH COMPARATOR</span>
             </div>
 
             <div>
               <div class="article-rubric">TACTILE SURFACE PALETTE</div>
-              <h2 class="article-serif-title">Compare All Five Editions</h2>
+              <h2 class="article-serif-title">Compare All Eight Editions</h2>
               <div class="brochure-ornament-bar"></div>
               <p class="editorial-body-copy">
-                Switch between all five architectural finishes below to preview the full charging case and two separate earbuds in real time.
+                Switch between all eight architectural finishes below to preview the full charging case and two separate earbuds in real time.
               </p>
             </div>
 
-            <div class="sage-burgundy-plate" style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding:7px 8px; border-radius:4px;">
-              <svg id="atelierHardwareSvg" viewBox="0 0 280 112" style="width:100%; max-width:240px; height:92px; overflow:visible;">
+            <div class="sage-burgundy-plate" style="display:flex; flex-direction:column; align-items:center; justify-content:center; padding:6px 7px; border-radius:4px;">
+              <svg id="atelierHardwareSvg" viewBox="0 0 280 112" style="width:100%; max-width:230px; height:84px; overflow:visible;">
                 <rect id="edCaseBody" x="72" y="22" width="136" height="72" rx="36" fill="#5C1A28" style="fill:#5C1A28;"/>
                 <path id="edCaseRim" d="M 74 58 Q 140 69 206 58" fill="none" stroke="#8A968E" stroke-width="3.2" style="stroke:#8A968E;"/>
                 <circle id="edCaseLed" cx="140" cy="63.5" r="2.8" fill="#FAF4E8" style="fill:#FAF4E8;"/>
@@ -1523,39 +1624,48 @@
                 </g>
               </svg>
 
-              <div class="material-swatches" role="group" aria-label="Select Somnify Edition">
+              <div class="material-swatches" style="gap:4px; margin-top:4px;" role="group" aria-label="Select Somnify Edition">
                 <button type="button" class="mat-chip active" data-edition-idx="0" data-body="#5C1A28" data-rim="#8A968E" data-led="#FAF4E8">
                   <span class="mat-dot" style="background:#5C1A28;"></span>BURGUNDY SAGE
                 </button>
                 <button type="button" class="mat-chip" data-edition-idx="1" data-body="#181D26" data-rim="#27A8FF" data-led="#BAE6FD">
                   <span class="mat-dot" style="background:#27A8FF;"></span>OBSIDIAN COBALT
                 </button>
-                <button type="button" class="mat-chip" data-edition-idx="2" data-body="#59544E" data-rim="#E5B96B" data-led="#FEF3C7">
-                  <span class="mat-dot" style="background:#E5B96B;"></span>WARM TITANIUM
+                <button type="button" class="mat-chip" data-edition-idx="2" data-body="#6E7378" data-rim="#CBD2D9" data-led="#F8FAFC">
+                  <span class="mat-dot" style="background:#CBD2D9;"></span>TITANIUM SILVER
                 </button>
-                <button type="button" class="mat-chip" data-edition-idx="3" data-body="#45363B" data-rim="#D97B93" data-led="#FCE7F3">
-                  <span class="mat-dot" style="background:#D97B93;"></span>DUSK TERRACOTTA
+                <button type="button" class="mat-chip" data-edition-idx="3" data-body="#5A3E2B" data-rim="#C68B49" data-led="#FDE68A">
+                  <span class="mat-dot" style="background:#C68B49;"></span>BRUSHED BRONZE
                 </button>
-                <button type="button" class="mat-chip" data-edition-idx="4" data-body="#1D2A33" data-rim="#5CE1E6" data-led="#CFFAFE">
-                  <span class="mat-dot" style="background:#5CE1E6;"></span>FROST CYAN
+                <button type="button" class="mat-chip" data-edition-idx="4" data-body="#EFE5D1" data-rim="#B89F72" data-led="#FFFBEB">
+                  <span class="mat-dot" style="background:#B89F72;"></span>CREAM IVORY
+                </button>
+                <button type="button" class="mat-chip" data-edition-idx="5" data-body="#7E3B2B" data-rim="#D97742" data-led="#FFEDD5">
+                  <span class="mat-dot" style="background:#D97742;"></span>TERRACOTTA COPPER
+                </button>
+                <button type="button" class="mat-chip" data-edition-idx="6" data-body="#183C31" data-rim="#6BA38B" data-led="#D1FAE5">
+                  <span class="mat-dot" style="background:#6BA38B;"></span>FOREST EMERALD
+                </button>
+                <button type="button" class="mat-chip" data-edition-idx="7" data-body="#4A5236" data-rim="#98A476" data-led="#ECFCCB">
+                  <span class="mat-dot" style="background:#98A476;"></span>OLIVE MOSS
                 </button>
               </div>
             </div>
 
             <div class="folio-footer">
               <span>${budStamp('#8A968E', '#5C1A28', 44, 26)} FULL CASE &amp; DUAL BUDS</span>
-              <span>FOLIO 11 / 16</span>
+              <span>FOLIO 14 / 20</span>
             </div>
           `
         },
 
-        /* PAGE 12 (CURATED): NOCTURNAL CHARGING METHODS */
+        /* PAGE 15 (CURATED): NOCTURNAL CHARGING METHODS */
         {
-          folio: '12',
+          folio: '15',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>X. CHARGING ARCHITECTURE</span>
+              <span>XIV. CHARGING ARCHITECTURE</span>
               <span>POWER &amp; DOCKING</span>
             </div>
 
@@ -1589,18 +1699,18 @@
 
             <div class="folio-footer">
               <span>${budStamp('#8A968E', '#5C1A28', 44, 26)} MULTI-MODE POWER</span>
-              <span>FOLIO 12 / 16</span>
+              <span>FOLIO 15 / 20</span>
             </div>
           `
         },
 
-        /* COMBINED PAGE 13 & 14: ALL FIVE EDITIONS SHOWCASE + PRICING ON ONE PAGE */
+        /* PAGE 16: ALL EIGHT EDITIONS SHOWCASE + PRICING */
         {
-          folio: '13–14',
+          folio: '16',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>XII–XIII. EDITIONS &amp; PRICING</span>
+              <span>XV. EDITIONS &amp; PRICING</span>
               <span>SLEEP DEEP • WAKE READY</span>
             </div>
 
@@ -1611,32 +1721,44 @@
               </p>
             </div>
 
-            <div class="sage-burgundy-plate combined-showcase-pricing-plate" style="width:100%; display:flex; flex-direction:column; justify-content:space-between; border-radius:4px; padding:6px 7px; gap:5px;">
-              <div style="display:grid; grid-template-columns:repeat(5, 1fr); gap:4px; align-items:center;">
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
-                  ${budStamp('#8A968E', '#5C1A28', 42, 25)}
-                  <span class="combined-edition-label" style="color:#5C1A28;">BURGUNDY</span>
+            <div class="sage-burgundy-plate combined-showcase-pricing-plate" style="width:100%; display:flex; flex-direction:column; justify-content:space-between; border-radius:4px; padding:5px 6px; gap:4px;">
+              <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:3px; align-items:center;">
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:2px 1px;">
+                  ${budStamp('#8A968E', '#5C1A28', 36, 22)}
+                  <span class="combined-edition-label" style="color:#5C1A28; font-size:6.2px;">BURGUNDY</span>
                 </div>
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
-                  ${budStamp('#27A8FF', '#181D26', 42, 25)}
-                  <span class="combined-edition-label" style="color:#2A161B;">COBALT</span>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:2px 1px;">
+                  ${budStamp('#27A8FF', '#181D26', 36, 22)}
+                  <span class="combined-edition-label" style="color:#2A161B; font-size:6.2px;">COBALT</span>
                 </div>
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
-                  ${budStamp('#E5B96B', '#59544E', 42, 25)}
-                  <span class="combined-edition-label" style="color:#2A161B;">TITANIUM</span>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:2px 1px;">
+                  ${budStamp('#CBD2D9', '#6E7378', 36, 22)}
+                  <span class="combined-edition-label" style="color:#2A161B; font-size:6.2px;">TITANIUM</span>
                 </div>
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
-                  ${budStamp('#D97B93', '#45363B', 42, 25)}
-                  <span class="combined-edition-label" style="color:#2A161B;">DUSK</span>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:2px 1px;">
+                  ${budStamp('#C68B49', '#5A3E2B', 36, 22)}
+                  <span class="combined-edition-label" style="color:#2A161B; font-size:6.2px;">BRONZE</span>
                 </div>
-                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:3px 1px;">
-                  ${budStamp('#5CE1E6', '#1D2A33', 42, 25)}
-                  <span class="combined-edition-label" style="color:#2A161B;">FROST</span>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:2px 1px;">
+                  ${budStamp('#B89F72', '#EFE5D1', 36, 22)}
+                  <span class="combined-edition-label" style="color:#2A161B; font-size:6.2px;">CREAM IVORY</span>
+                </div>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:2px 1px;">
+                  ${budStamp('#D97742', '#7E3B2B', 36, 22)}
+                  <span class="combined-edition-label" style="color:#2A161B; font-size:6.2px;">COPPER</span>
+                </div>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:2px 1px;">
+                  ${budStamp('#6BA38B', '#183C31', 36, 22)}
+                  <span class="combined-edition-label" style="color:#2A161B; font-size:6.2px;">EMERALD</span>
+                </div>
+                <div style="display:flex; flex-direction:column; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.22); border-radius:3px; padding:2px 1px;">
+                  ${budStamp('#98A476', '#4A5236', 36, 22)}
+                  <span class="combined-edition-label" style="color:#2A161B; font-size:6.2px;">OLIVE MOSS</span>
                 </div>
               </div>
 
-              <div style="display:flex; flex-direction:column; gap:4px;">
-                <div style="display:flex; justify-content:space-between; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.25); border-left:3px solid #8A968E; border-radius:3px; padding:5px 8px;">
+              <div style="display:flex; flex-direction:column; gap:3px;">
+                <div style="display:flex; justify-content:space-between; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.25); border-left:3px solid #8A968E; border-radius:3px; padding:4px 7px;">
                   <div>
                     <div class="combined-tier-title" style="color:#5E6861;">CORE EDITION • CASE + DUAL BUDS</div>
                     <div class="combined-tier-desc" style="color:#2A161B;">Silicone tips, USB-C cable &amp; standard sleep pacing</div>
@@ -1644,15 +1766,15 @@
                   <div class="combined-tier-price" style="color:#5C1A28;">$179</div>
                 </div>
 
-                <div style="display:flex; justify-content:space-between; align-items:center; background:#5C1A28; color:#FAF4E8; border:1px solid #5C1A28; border-radius:3px; padding:5px 8px;">
+                <div style="display:flex; justify-content:space-between; align-items:center; background:#5C1A28; color:#FAF4E8; border:1px solid #5C1A28; border-radius:3px; padding:4px 7px;">
                   <div>
-                    <div class="combined-tier-title" style="color:#C9B99A;">SCHOLAR BUNDLE • ALL 5 FINISHES + RECAP+</div>
+                    <div class="combined-tier-title" style="color:#C9B99A;">SCHOLAR BUNDLE • ALL 8 FINISHES + RECAP+</div>
                     <div class="combined-tier-desc" style="color:rgba(250,244,232,0.92);">Full case, dual buds, wireless pad &amp; Dream-Dashboard</div>
                   </div>
                   <div class="combined-tier-price" style="color:#FAF4E8;">$229</div>
                 </div>
 
-                <div style="display:flex; justify-content:space-between; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.25); border-left:3px solid #5C1A28; border-radius:3px; padding:5px 8px;">
+                <div style="display:flex; justify-content:space-between; align-items:center; background:#FAF4E8; border:1px solid rgba(92,26,40,0.25); border-left:3px solid #5C1A28; border-radius:3px; padding:4px 7px;">
                   <div>
                     <div class="combined-tier-title" style="color:#5C1A28;">DREAM-DASHBOARD ANNUAL PASS</div>
                     <div class="combined-tier-desc" style="color:#2A161B;">Unlimited lecture recap notes &amp; cycle analytics</div>
@@ -1663,19 +1785,33 @@
             </div>
 
             <div class="folio-footer">
-              <span>ALL 5 EDITIONS &amp; PRICING</span>
-              <span>FOLIO 13–14 / 16</span>
+              <span>ALL 8 EDITIONS &amp; PRICING</span>
+              <span>FOLIO 16 / 20</span>
             </div>
           `
         },
 
-        /* PAGE 15: ABOUT US CONTENT PAGE */
+        /* PAGE 17: LARGE MATCHING "Who we are ?" PROMPT PAGE */
         {
-          folio: '15',
+          folio: '17',
+          spreadClass: '',
+          html: `
+            <div style="margin:auto; text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:12px 10px; z-index:5;">
+              <p class="who-we-are-large" style="text-align:center;">Who we are ?</p>
+              <p class="pull-quote-print" style="margin:10px auto 0 auto; max-width:275px; text-align:center; border-left:none; border-top:1px solid rgba(92,26,40,0.22); border-bottom:1px solid rgba(92,26,40,0.22);">
+                “Every big idea starts with a late-night question—and a team willing to chase it until morning.”
+              </p>
+            </div>
+          `
+        },
+
+        /* PAGE 18 (SECOND LAST PAGE): ABOUT US CONTENT PAGE */
+        {
+          folio: '18',
           spreadClass: '',
           html: `
             <div class="running-head">
-              <span>XIV. ABOUT US</span>
+              <span>XVI. ABOUT US</span>
               <span>TEAM LAXPARION • IEEE VIBGYOR</span>
             </div>
 
@@ -1705,14 +1841,14 @@
 
             <div class="folio-footer">
               <span>TEAM LAXPARION • IEEE VIBGYOR</span>
-              <span>FOLIO 15 / 16</span>
+              <span>FOLIO 18 / 20</span>
             </div>
           `
         },
 
-        /* PAGE 16 (LAST PAGE): ORDER NOW ADVERTISING PAGE (NO PRICE + DEMO QR CODE) */
+        /* PAGE 19 (LAST PAGE): ORDER NOW ADVERTISING PAGE (NO PRICE + DEMO QR CODE) */
         {
-          folio: '16',
+          folio: '19',
           spreadClass: 'spread-cover',
           html: `
             <div class="running-head">
@@ -1735,16 +1871,22 @@
                 Includes Full Charging Case, Two Separate Somnify Buds, Soft Silicone Ear Tips &amp; Dream-Dashboard Access.
               </p>
 
-              <a id="orderNowCtaBtn" href="https://somn-ify.netlify.app" target="_blank" rel="noopener noreferrer"
-                style="display:inline-block; text-decoration:none; padding:6px 15px; background:#8A968E; color:#FAF4E8; border:1px solid #FAF4E8; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
-                ORDER NOW
-              </a>
+              <div style="display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px;">
+                <a id="orderNowCtaBtn" href="https://somn-ify.netlify.app" target="_blank" rel="noopener noreferrer"
+                  style="display:inline-block; text-decoration:none; padding:6px 14px; background:#8A968E; color:#FAF4E8; border:1px solid #FAF4E8; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
+                  ORDER NOW
+                </a>
+                <a id="officialSiteCtaBtn" href="https://somnify-one.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  style="display:inline-block; text-decoration:none; padding:6px 14px; background:#FAF4E8; color:#5C1A28; border:1px solid #C9B99A; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
+                  CLICK HERE
+                </a>
+              </div>
               <div id="orderConfirmNote" style="margin-top:5px; font-family:var(--font-mono); font-size:8px; letter-spacing:0.1em; color:#F2CE7E; min-height:11px;"></div>
             </div>
 
             <div class="folio-footer">
               <span>SOMNIFY.COM • SCAN DEMO QR</span>
-              <span>FOLIO 16 / 16</span>
+              <span>FOLIO 19 / 20</span>
             </div>
           `
         }
@@ -1841,9 +1983,12 @@
       const ATELIER_EDITIONS = [
         { body: '#5C1A28', rim: '#8A968E', led: '#FAF4E8' },
         { body: '#181D26', rim: '#27A8FF', led: '#BAE6FD' },
-        { body: '#59544E', rim: '#E5B96B', led: '#FEF3C7' },
-        { body: '#45363B', rim: '#D97B93', led: '#FCE7F3' },
-        { body: '#1D2A33', rim: '#5CE1E6', led: '#CFFAFE' }
+        { body: '#6E7378', rim: '#CBD2D9', led: '#F8FAFC' },
+        { body: '#5A3E2B', rim: '#C68B49', led: '#FDE68A' },
+        { body: '#EFE5D1', rim: '#B89F72', led: '#FFFBEB' },
+        { body: '#7E3B2B', rim: '#D97742', led: '#FFEDD5' },
+        { body: '#183C31', rim: '#6BA38B', led: '#D1FAE5' },
+        { body: '#4A5236', rim: '#98A476', led: '#ECFCCB' }
       ];
 
       function isMobile() {
@@ -1851,7 +1996,7 @@
       }
 
       function formatFolioLabel(folio) {
-        return folio ? `FOLIO ${folio} / 16` : 'EDITIONS INTRO';
+        return folio ? `FOLIO ${folio} / 20` : 'EDITIONS INTRO';
       }
 
       function applyAtelierEditionByIndex(idx) {
@@ -2004,7 +2149,7 @@
           rightPage.innerHTML = pR.html + (rightIdx < MAGAZINE_PAGES.length - 1 ? '<div class="page-curl-hotspot" title="Turn Page"></div>' : '');
 
           const leftLabel = pL.folio ? `FOLIO ${pL.folio}` : 'INTRO';
-          const rightLabel = pR.folio ? `${pR.folio} / 16` : 'INTRO / 16';
+          const rightLabel = pR.folio ? `${pR.folio} / 20` : 'INTRO / 20';
           folioStatus.textContent = `${leftLabel}–${rightLabel}`;
         }
 
