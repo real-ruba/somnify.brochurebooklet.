@@ -144,7 +144,18 @@
     .desk-jump-links {
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 6px;
+    }
+
+    .top-credit-line {
+      font-family: var(--font-avantgarde);
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--emerald-deep);
+      text-transform: uppercase;
+      padding-left: 2px;
     }
 
     .top-flip-hint {
@@ -994,6 +1005,7 @@
       <button id="jumpCoverBtn" type="button" class="desk-link-btn">COVER</button>
       <button id="jumpEssayBtn" type="button" class="desk-link-btn">HOW IT WORKS</button>
       <button id="jumpAtelierBtn" type="button" class="desk-link-btn">EDITIONS</button>
+      <span class="top-credit-line">A DIGITAL BROCHRE BY RUBA FATHIMA</span>
     </div>
   </header>
 
@@ -1146,7 +1158,7 @@
       }
 
       /* ======================================================================
-         EDITORIAL MAGAZINE PAGES (PAGES 13 & 14 COMBINED INTO ONE PAGE)
+         EDITORIAL MAGAZINE PAGES (20 FOLIOS TOTAL)
          ====================================================================== */
       const MAGAZINE_PAGES = [
         /* PAGE 01: FRONT COVER — SOMNIFY PICTURE & MASTHEAD */
@@ -1916,13 +1928,17 @@
               </p>
 
               <div style="display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px;">
-                <a id="orderNowCtaBtn" href="https://somn-ify.netlify.app" target="_blank" rel="noopener noreferrer"
+                <a id="orderNowCtaBtn" href="https://so-mnify.netlify.app" target="_blank" rel="noopener noreferrer"
                   style="display:inline-block; text-decoration:none; padding:6px 14px; background:#8A968E; color:#FAF4E8; border:1px solid #FAF4E8; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
                   ORDER NOW
                 </a>
                 <a id="officialSiteCtaBtn" href="https://somnify-one.vercel.app/" target="_blank" rel="noopener noreferrer"
                   style="display:inline-block; text-decoration:none; padding:6px 14px; background:#FAF4E8; color:#5C1A28; border:1px solid #C9B99A; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
                   CLICK HERE
+                </a>
+                <a id="officialAppCtaBtn" href="https://somnii-fy.netlify.app" target="_blank" rel="noopener noreferrer"
+                  style="display:inline-block; text-decoration:none; padding:6px 14px; background:#7A2638; color:#FAF4E8; border:1px solid #C9B99A; border-radius:4px; font-family:var(--font-mono); font-size:9px; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; cursor:pointer; box-shadow:0 6px 16px rgba(0,0,0,0.35);">
+                  OFFICIAL APP
                 </a>
               </div>
               <div id="orderConfirmNote" style="margin-top:5px; font-family:var(--font-mono); font-size:8px; letter-spacing:0.1em; color:#F2CE7E; min-height:11px;"></div>
@@ -2205,7 +2221,7 @@
         const orderNote = document.getElementById('orderConfirmNote');
         if (orderBtn && orderNote) {
           orderBtn.addEventListener('click', () => {
-            orderNote.textContent = 'OPENING SOMN-IFY.NETLIFY.APP...';
+            orderNote.textContent = 'OPENING SO-MNIFY.NETLIFY.APP...';
           });
         }
 
